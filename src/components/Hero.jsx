@@ -83,7 +83,7 @@ function Hero() {
           <div className="hero-image-wrapper">
             <img
               className="hero-profile-image"
-              src={`${import.meta.env.BASE_URL}Geoflex%20(2).jpg`}
+              src={`${import.meta.env.BASE_URL}portfolio.jpg`}
               alt="Ezekiel Geoffrey Izam"
             />
             <span className="profile-image-orbit" aria-hidden="true"></span>
